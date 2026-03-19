@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ninh Bình — Khám Phá Cố Đô</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- CSS của mình -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════
+       TOPBAR (dải thông tin nhỏ phía trên)
+  ═══════════════════════════════ -->
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="topbar-left">
+        <span>📞 +84 229 3871 555</span>
+        <span class="topbar-divider">|</span>
+        <span>✉️ info@ninhbinhtourism.vn</span>
+      </div>
+      <div class="topbar-right">
+        <span>🕐 T2–T6: 7:30 – 17:30</span>
+        <div class="topbar-socials">
+          <a href="#" aria-label="Facebook">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════
+       NAV CHÍNH
+  ═══════════════════════════════ -->
+  <nav id="main-nav">
+    <!-- Logo -->
+    <a class="nav-logo" href="#">
+      <div class="nav-logo-mark">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+          <path d="M16 2 L30 28 L2 28 Z" fill="none" stroke="white" stroke-width="1.5" opacity="0.6"/>
+          <path d="M16 8 L26 26 L6 26 Z" fill="white" opacity="0.9"/>
+          <circle cx="16" cy="13" r="2.5" fill="#1a7a8a"/>
+        </svg>
+      </div>
+      <div class="nav-logo-text-wrap">
+        <span class="nav-logo-main">Ninh Bình</span>
+        <span class="nav-logo-sub">Tourism</span>
+      </div>
+    </a>
+
+    <!-- Links giữa -->
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#attractions">Tham Quan</a></li>
+      <li><a href="#food">Ẩm Thực</a></li>
+      <li><a href="#history">Lịch Sử</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Liên Hệ</a></li>
+    </ul>
+
+    <!-- Bên phải: ngôn ngữ + CTA -->
+    <div class="nav-right">
+      <div class="nav-lang">
+        <span class="nav-lang-active">VI</span>
+        <span class="nav-lang-sep">/</span>
+        <a href="#" class="nav-lang-opt">EN</a>
+      </div>
+      <a href="#contact" class="nav-cta">
+        <span>Đặt Tour</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════════
+       HERO
+  ═══════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Di sản UNESCO · Hạ Long trên cạn</div>
+      <h1 class="hero-title">
+        Khám phá<br />
+        <em>Ninh Bình</em><br />
+        huyền diệu
+      </h1>
+      <p class="hero-subtitle">
+        Núi đá vôi kỳ vĩ, sông nước bình yên và ngàn năm lịch sử —
+        Ninh Bình chờ bạn khám phá từng góc khuất thơ mộng.
+      </p>
+      <div class="hero-btns">
+        <a href="#attractions" class="btn-primary">✦ Khám Phá Ngay</a>
+        <a href="#history" class="btn-outline">Tìm Hiểu Lịch Sử</a>
+      </div>
+    </div>
+
+    <!-- Thanh thống kê cuối hero -->
+    <div class="hero-stats">
+      <div class="stat-item">
+        <div class="stat-num">1.400+</div>
+        <div class="stat-label">Năm lịch sử</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">2014</div>
+        <div class="stat-label">Di sản UNESCO</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">48</div>
+        <div class="stat-label">Hang động kỳ bí</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">7.5M</div>
+        <div class="stat-label">Khách/năm</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       ĐIỂM THAM QUAN
+  ═══════════════════════════════ -->
+  <section class="attractions" id="attractions">
+    <div class="section-inner">
+      <div class="section-head">
+        <div class="chip">🗺 Điểm Đến</div>
+        <h2 class="section-title">Những nơi không thể bỏ qua</h2>
+        <p class="section-desc">
+          Từ hang động huyền bí đến chùa chiền linh thiêng, Ninh Bình
+          mang đến vô vàn trải nghiệm khó quên.
+        </p>
+      </div>
+
+      <div class="attract-grid">
+        <!-- Card lớn -->
+        <div class="attract-card">
+          <img
+            src="images/trang-an.jpg"
+            alt="Tràng An"
+            onerror="this.src='https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=800&q=80'"
+          />
+          <div class="attract-overlay">
+            <span class="attract-tag">Di sản UNESCO</span>
+            <h3 class="attract-name">Quần thể Tràng An</h3>
+            <p class="attract-desc">
+              Hành trình thuyền xuyên qua 48 hang động và thung lũng núi
+              đá vôi được UNESCO công nhận. Bối cảnh phim Kong: Skull Island.
+            </p>
+          </div>
+          <div class="attract-icon">⛵</div>
+        </div>
+
+        <div class="attract-card">
+          <img
+            src="images/tam-coc.jpg"
+            alt="Tam Cốc"
+            onerror="this.src='https://images.unsplash.com/photo-1570366583862-f91883984fde?w=600&q=80'"
+          />
+          <div class="attract-overlay">
+            <span class="attract-tag">Sông & Núi</span>
+            <h3 class="attract-name">Tam Cốc</h3>
+            <p class="attract-desc">
+              Xuôi thuyền nhẹ qua ba hang động trên dòng sông lúa vàng.
+            </p>
+          </div>
+          <div class="attract-icon">🚣</div>
+        </div>
+
+        <div class="attract-card">
+          <img
+            src="images/bai-dinh.jpg"
+            alt="Chùa Bái Đính"
+            onerror="this.src='https://images.unsplash.com/photo-1563492065599-3520f775eeed?w=600&q=80'"
+          />
+          <div class="attract-overlay">
+            <span class="attract-tag">Tâm linh</span>
+            <h3 class="attract-name">Chùa Bái Đính</h3>
+            <p class="attract-desc">
+              Chùa lớn nhất Đông Nam Á với hàng trăm tượng La Hán.
+            </p>
+          </div>
+          <div class="attract-icon">🛕</div>
+        </div>
+
+        <div class="attract-card">
+          <img
+            src="images/hang-mua.jpg"
+            alt="Núi Mua"
+            onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80'"
+          />
+          <div class="attract-overlay">
+            <span class="attract-tag">Leo núi</span>
+            <h3 class="attract-name">Núi Mua (Hang Múa)</h3>
+            <p class="attract-desc">
+              500 bậc thang dẫn đến đỉnh núi với toàn cảnh Tam Cốc kỳ vĩ.
+            </p>
+          </div>
+          <div class="attract-icon">⛰</div>
+        </div>
+
+        <div class="attract-card">
+          <img
+            src="images/cuc-phuong.jpg"
+            alt="Cúc Phương"
+            onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80'"
+          />
+          <div class="attract-overlay">
+            <span class="attract-tag">Thiên nhiên</span>
+            <h3 class="attract-name">Vườn QG Cúc Phương</h3>
+            <p class="attract-desc">
+              Rừng nhiệt đới cổ đại, nơi sinh sống của hàng ngàn loài quý hiếm.
+            </p>
+          </div>
+          <div class="attract-icon">🌿</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       ẨM THỰC
+  ═══════════════════════════════ -->
+  <section class="food" id="food">
+    <div class="section-inner">
+      <div class="section-head">
+        <div class="chip yellow">🍜 Ẩm Thực</div>
+        <h2 class="section-title">Hương vị đất cố đô</h2>
+        <p class="section-desc">
+          Những món ăn mang đậm dấu ấn vùng đồng bằng núi đá và sông nước Ninh Bình.
+        </p>
+      </div>
+
+      <div class="food-grid">
+        <div class="food-card">
+          <div class="food-img">
+            <img
+              src="images/com-chay.jpg"
+              alt="Cơm cháy"
+              onerror="this.src='https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=500&q=80'"
+            />
+            <div class="food-rank">1</div>
+          </div>
+          <div class="food-body">
+            <h3 class="food-name">Cơm cháy Ninh Bình</h3>
+            <span class="food-en">Crispy scorched rice</span>
+            <p class="food-desc">
+              Lớp cơm vàng giòn tan chiên dầu, ăn kèm thịt dê xào sả ớt.
+              Biểu tượng ẩm thực không thể thiếu khi đến Ninh Bình.
+            </p>
+            <span class="food-price">50.000 – 120.000 đ</span>
+          </div>
+        </div>
+
+        <div class="food-card">
+          <div class="food-img">
+            <img
+              src="images/thit-de.jpg"
+              alt="Thịt dê"
+              onerror="this.src='https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=500&q=80'"
+            />
+            <div class="food-rank">2</div>
+          </div>
+          <div class="food-body">
+            <h3 class="food-name">Thịt dê núi</h3>
+            <span class="food-en">Mountain goat</span>
+            <p class="food-desc">
+              Dê leo núi đá vôi ăn cỏ tự nhiên cho thịt săn chắc, thơm ngon.
+              Chế biến đa dạng: tái chanh, nướng vỉ, xào lăn.
+            </p>
+            <span class="food-price">80.000 – 200.000 đ</span>
+          </div>
+        </div>
+
+        <div class="food-card">
+          <div class="food-img">
+            <img
+              src="images/ruou-kim-son.jpg"
+              alt="Rượu Kim Sơn"
+              onerror="this.src='https://images.unsplash.com/photo-1547592180-85f173990554?w=500&q=80'"
+            />
+            <div class="food-rank">3</div>
+          </div>
+          <div class="food-body">
+            <h3 class="food-name">Rượu Kim Sơn</h3>
+            <span class="food-en">Kim Son rice wine</span>
+            <p class="food-desc">
+              Rượu nếp cái hoa vàng ủ men truyền thống. Đặc sản lý tưởng
+              để mang về làm quà cho bạn bè, người thân.
+            </p>
+            <span class="food-price">80.000 – 300.000 đ/chai</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       LỊCH SỬ
+  ═══════════════════════════════ -->
+  <section class="history" id="history">
+    <div class="section-inner">
+      <div class="section-head">
+        <div class="chip">🏛 Lịch Sử</div>
+        <h2 class="section-title">Cố đô nghìn năm tuổi</h2>
+        <p class="section-desc">
+          Hoa Lư — trái tim của nhà nước phong kiến đầu tiên trong lịch sử Việt Nam độc lập.
+        </p>
+      </div>
+
+      <div class="histo-grid">
+        <div class="histo-img-group">
+          <img
+            class="histo-img-main"
+            src="images/hoa-lu.jpg"
+            alt="Hoa Lư"
+            onerror="this.src='https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=700&q=80'"
+          />
+          <img
+            class="histo-img-float"
+            src="images/den-tho.jpg"
+            alt="Đền thờ"
+            onerror="this.src='https://images.unsplash.com/photo-1563492065599-3520f775eeed?w=400&q=80'"
+          />
+        </div>
+
+        <div class="histo-right">
+          <div class="timeline-list">
+            <div class="tl-item">
+              <div class="tl-dot">I</div>
+              <div class="tl-content">
+                <div class="tl-year">Năm 968</div>
+                <div class="tl-title">Đinh Tiên Hoàng lập Đại Cồ Việt</div>
+                <div class="tl-body">
+                  Đinh Bộ Lĩnh dẹp loạn 12 sứ quân, lên ngôi hoàng đế,
+                  đặt quốc hiệu Đại Cồ Việt và chọn Hoa Lư làm kinh đô.
+                </div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot">II</div>
+              <div class="tl-content">
+                <div class="tl-year">Năm 980</div>
+                <div class="tl-title">Lê Hoàn — Chiến thắng quân Tống</div>
+                <div class="tl-body">
+                  Lê Hoàn lên ngôi, chỉ huy đánh tan quân Tống xâm lược
+                  năm 981, bảo vệ nền độc lập vừa giành được.
+                </div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot">III</div>
+              <div class="tl-content">
+                <div class="tl-year">Năm 1010</div>
+                <div class="tl-title">Lý Thái Tổ dời đô Thăng Long</div>
+                <div class="tl-body">
+                  Lý Công Uẩn viết Chiếu dời đô, chuyển kinh đô ra Thăng Long.
+                  Hoa Lư trở thành cố đô linh thiêng, bảo lưu nhiều di tích vô giá.
+                </div>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-dot">IV</div>
+              <div class="tl-content">
+                <div class="tl-year">Năm 2014</div>
+                <div class="tl-title">Di sản Văn hóa & Thiên nhiên UNESCO</div>
+                <div class="tl-body">
+                  Tràng An được UNESCO vinh danh là Di sản Hỗn hợp đầu tiên
+                  của Đông Nam Á — khẳng định giá trị tầm thế giới của Ninh Bình.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       GALLERY
+  ═══════════════════════════════ -->
+  <section class="gallery" id="gallery">
+    <div class="section-inner">
+      <div class="section-head">
+        <div class="chip teal">📷 Thư Viện Ảnh</div>
+        <h2 class="section-title">Ninh Bình qua từng khoảnh khắc</h2>
+        <p class="section-desc">
+          Mỗi góc nhìn là một câu chuyện — từ bình minh trên sông đến hoàng hôn sau núi đá.
+        </p>
+      </div>
+
+      <div class="gallery-masonry">
+        <div class="gal-item tall">
+          <img
+            src="images/gallery-1.jpg"
+            alt="Núi đá"
+            onerror="this.src='https://images.unsplash.com/photo-1559592413-7cec4d0cae2b?w=500&q=80'"
+          />
+          <span class="gal-label">Karst Mountains</span>
+        </div>
+        <div class="gal-item">
+          <img
+            src="images/gallery-2.jpg"
+            alt="Tràng An"
+            onerror="this.src='https://images.unsplash.com/photo-1583417319070-4a69db38a482?w=500&q=80'"
+          />
+          <span class="gal-label">Tràng An</span>
+        </div>
+        <div class="gal-item">
+          <img
+            src="images/gallery-3.jpg"
+            alt="Tam Cốc"
+            onerror="this.src='https://images.unsplash.com/photo-1570366583862-f91883984fde?w=500&q=80'"
+          />
+          <span class="gal-label">Tam Cốc</span>
+        </div>
+        <div class="gal-item tall">
+          <img
+            src="images/gallery-4.jpg"
+            alt="Chùa"
+            onerror="this.src='https://images.unsplash.com/photo-1563492065599-3520f775eeed?w=500&q=80'"
+          />
+          <span class="gal-label">Bái Đính Temple</span>
+        </div>
+        <div class="gal-item wide">
+          <img
+            src="images/gallery-5.jpg"
+            alt="Sông"
+            onerror="this.src='https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80'"
+          />
+          <span class="gal-label">River at sunset</span>
+        </div>
+        <div class="gal-item">
+          <img
+            src="images/gallery-6.jpg"
+            alt="Hang Múa"
+            onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=80'"
+          />
+          <span class="gal-label">Hang Múa Peak</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       CTA STRIP
+  ═══════════════════════════════ -->
+  <div class="cta-strip">
+    <div class="cta-text">
+      <h3>Sẵn sàng khám phá Ninh Bình?</h3>
+      <p>
+        Hãy để chúng tôi giúp bạn lên kế hoạch hành trình hoàn hảo —
+        từ tham quan, ẩm thực đến lưu trú giữa thiên nhiên.
+      </p>
+    </div>
+    <a href="#contact" class="btn-primary">📍 Liên Hệ Đặt Tour</a>
+  </div>
+
+  <!-- ═══════════════════════════════
+       LIÊN HỆ
+  ═══════════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="section-inner">
+      <div class="section-head">
+        <div class="chip teal">📍 Liên Hệ</div>
+        <h2 class="section-title">Tìm chúng tôi tại Ninh Bình</h2>
+        <p class="section-desc">
+          Văn phòng du lịch và thông tin liên hệ để đặt tour, hỏi đáp về hành trình.
+        </p>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Google Maps -->
+        <div class="map-box">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119274.49!2d105.9762!3d20.2588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135932095af1e89%3A0x41f8bed2d4a2e1!2sNinh+B%C3%ACnh!5e0!3m2!1svi!2svn!4v1"
+            allowfullscreen
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+
+        <!-- Thông tin liên hệ -->
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon green">📍</div>
+            <div>
+              <div class="contact-label">Địa chỉ</div>
+              <div class="contact-value">
+                Đường Trần Hưng Đạo, Phường Đông Thành,<br />
+                TP. Ninh Bình, tỉnh Ninh Bình
+              </div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon teal">📞</div>
+            <div>
+              <div class="contact-label">Điện thoại</div>
+              <div class="contact-value">
+                <a href="tel:+842293871555">+84 229 3871 555</a><br />
+                <a href="tel:+842293874555">+84 229 3874 555</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon yellow">✉️</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">
+                <a href="mailto:info@ninhbinhtourism.vn">info@ninhbinhtourism.vn</a>
+              </div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon green">🕐</div>
+            <div>
+              <div class="contact-label">Giờ làm việc</div>
+              <div class="contact-value">
+                Thứ 2 – Thứ 6: 7:30 – 17:30<br />
+                Thứ 7 – CN: 8:00 – 12:00
+              </div>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon teal">🚌</div>
+            <div>
+              <div class="contact-label">Cách di chuyển</div>
+              <div class="contact-value">
+                Cách Hà Nội ~100km · Xe khách tuyến Hà Nội – Ninh Bình ·
+                Tàu hoả từ Ga Hà Nội (~2 giờ)
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════
+       FOOTER
+  ═══════════════════════════════ -->
+  <footer>
+    <div class="footer-top">
+      <!-- Cột 1: Thương hiệu -->
+      <div class="footer-col footer-brand-col">
+        <div class="footer-logo">
+          <div class="footer-logo-mark">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+              <path d="M16 2 L30 28 L2 28 Z" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+              <path d="M16 8 L26 26 L6 26 Z" fill="white" opacity="0.85"/>
+              <circle cx="16" cy="13" r="2.5" fill="#3ab5c8"/>
+            </svg>
+          </div>
+          <div>
+            <div class="footer-logo-name">Ninh Bình</div>
+            <div class="footer-logo-tagline">Tourism</div>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Khám phá vẻ đẹp huyền diệu của cố đô ngàn năm — nơi núi đá chạm mặt nước và lịch sử hoà quyện cùng thiên nhiên.
+        </p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Facebook" class="footer-social-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="Instagram" class="footer-social-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube" class="footer-social-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 1.96C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.96-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" fill="white"/></svg>
+          </a>
+          <a href="#" aria-label="TikTok" class="footer-social-btn">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.34 6.34 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Cột 2: Khám phá -->
+      <div class="footer-col">
+        <h4 class="footer-col-title">Khám Phá</h4>
+        <ul class="footer-nav-list">
+          <li><a href="#attractions">Tràng An – Di sản UNESCO</a></li>
+          <li><a href="#attractions">Tam Cốc – Bích Động</a></li>
+          <li><a href="#attractions">Chùa Bái Đính</a></li>
+          <li><a href="#attractions">Núi Mua – Hang Múa</a></li>
+          <li><a href="#attractions">VQG Cúc Phương</a></li>
+          <li><a href="#attractions">Cố đô Hoa Lư</a></li>
+        </ul>
+      </div>
+
+      <!-- Cột 3: Thông tin -->
+      <div class="footer-col">
+        <h4 class="footer-col-title">Thông Tin</h4>
+        <ul class="footer-nav-list">
+          <li><a href="#food">Ẩm thực đặc sản</a></li>
+          <li><a href="#history">Lịch sử &amp; Văn hóa</a></li>
+          <li><a href="#gallery">Thư viện ảnh</a></li>
+          <li><a href="#contact">Đặt tour</a></li>
+          <li><a href="#">Chính sách bảo mật</a></li>
+          <li><a href="#">Điều khoản sử dụng</a></li>
+        </ul>
+      </div>
+
+      <!-- Cột 4: Liên hệ -->
+      <div class="footer-col">
+        <h4 class="footer-col-title">Liên Hệ</h4>
+        <ul class="footer-contact-list">
+          <li>
+            <span class="footer-contact-icon">📍</span>
+            <span>Đường Trần Hưng Đạo, TP. Ninh Bình</span>
+          </li>
+          <li>
+            <span class="footer-contact-icon">📞</span>
+            <a href="tel:+842293871555">+84 229 3871 555</a>
+          </li>
+          <li>
+            <span class="footer-contact-icon">✉️</span>
+            <a href="mailto:info@ninhbinhtourism.vn">info@ninhbinhtourism.vn</a>
+          </li>
+          <li>
+            <span class="footer-contact-icon">🕐</span>
+            <span>T2–T6: 7:30–17:30 | T7–CN: 8:00–12:00</span>
+          </li>
+        </ul>
+        <div class="footer-badge">
+          <span class="footer-badge-icon">🏛</span>
+          <div>
+            <div class="footer-badge-title">Di sản UNESCO 2014</div>
+            <div class="footer-badge-sub">Quần thể Tràng An</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2025 Ninh Bình Tourism. Bảo lưu mọi quyền.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Chính sách bảo mật</a>
+        <a href="#">Điều khoản</a>
+        <a href="#">Sitemap</a>
+      </div>
+      <p class="footer-made">Thiết kế với ❤ cho vùng đất cố đô</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
